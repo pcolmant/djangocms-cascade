@@ -8,7 +8,7 @@ https://github.com/divio/django-filer/archive/develop.zip
 django-mptt==0.8.7
 django-sass-processor==0.5.5
 django-sekizai==0.10.0
-Django-Select2==5.11.1
+Django-Select2==8.4.1
 django-treebeard==4.1.2
 djangocms-bootstrap3==0.3.0
 djangocms-text-ckeditor==3.4.0
